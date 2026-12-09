@@ -19,7 +19,5 @@ int main() {
 
     printf("Право первого хода (1 - да, 0 - нет): %d\n", condition);
 
-   
-
-    return 0;
+   return 0;
 }
